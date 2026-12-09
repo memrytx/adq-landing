@@ -9134,7 +9134,13 @@
     width: calc(100% - 60px);
     margin-inline: auto;
   }
-  .page .gaming > .wideMedia { height: auto; aspect-ratio: auto; }
+  .page .closing .processTitle { width: auto; margin-inline: 0; }
+  .page .fastTrack .packageCard h4 { overflow-wrap: normal; }
+}
+
+/* Full-width gaming showreel on phones and tablets. */
+@media (max-width: 1300px) {
+  .page .gaming > .wideMedia { width: 100%; height: auto; aspect-ratio: auto; }
   .page .gaming > .wideMedia > img {
     width: 100%;
     height: auto;
@@ -9143,8 +9149,6 @@
     clip-path: inset(1.25%);
     transform: scale(calc(1 / .975));
   }
-  .page .closing .processTitle { width: auto; margin-inline: 0; }
-  .page .fastTrack .packageCard h4 { overflow-wrap: normal; }
 }
 
 /* The horizontal timeline fades out at both ends in every horizontal layout. */
